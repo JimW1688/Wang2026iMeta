@@ -1,0 +1,28 @@
+Sample,Preparation,Dose_pct,P_acidilactici_pct
+D1_MDX_R1,Granule,0,0.02824
+D1_MDX_R2,Granule,0,0.02553
+D1_MDX_R3,Granule,0,0.02648
+D1_COF1_R1,Granule,1,0.2825
+D1_COF1_R2,Granule,1,0.2807
+D1_COF1_R3,Granule,1,0.3809
+D1_COF3_R1,Granule,3,0.7976
+D1_COF3_R2,Granule,3,0.6964
+D1_COF3_R3,Granule,3,0.8364
+D1_COF5_R1,Granule,5,2.794
+D1_COF5_R2,Granule,5,2.88
+D1_COF5_R3,Granule,5,2.41
+D1_Water_R1,Water extract,0,0
+D1_Water_R2,Water extract,0,0
+D1_Water_R3,Water extract,0,0
+D1_Water_R4,Water extract,0,0
+D1_Water_R5,Water extract,0,0
+D1_Water_R6,Water extract,0,0
+D1_COF-WE1_R1,Water extract,1,0.0009003
+D1_COF-WE1_R2,Water extract,1,0.0009278
+D1_COF-WE1_R3,Water extract,1,0.001034
+D1_COF-WE3_R1,Water extract,3,0.02155
+D1_COF-WE3_R2,Water extract,3,0.01977
+D1_COF-WE3_R3,Water extract,3,0.01629
+D1_COF-WE5_R1,Water extract,5,0.0851
+D1_COF-WE5_R2,Water extract,5,0.0863
+D1_COF-WE5_R3,Water extract,5,0.1232

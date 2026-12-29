@@ -1,0 +1,9 @@
+Profile,Term,Df,R2,F,P
+Pathways,CMM,86,0.3251,92.85,0.001
+Pathways,Donor,2,0.3275,4022.11,0.001
+Pathways,Interaction,172,0.3261,46.57,0.001
+Pathways,Residual,522,0.0213,NA,NA
+Species,CMM,86,0.2739,107.26,0.001
+Species,Donor,2,0.4221,7106.97,0.001
+Species,Interaction,172,0.2885,56.49,0.001
+Species,Residual,522,0.0155,NA,NA

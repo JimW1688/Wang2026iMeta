@@ -1,0 +1,57 @@
+Genus,MDX_same_direction,Class,n_CMMs
+Flavonifractor,TRUE,Consistent up,0
+Flavonifractor,TRUE,Consistent down,70
+Flavonifractor,TRUE,Donor-specific,0
+Flavonifractor,TRUE,Mixed,14
+Vescimonas,TRUE,Consistent up,0
+Vescimonas,TRUE,Consistent down,70
+Vescimonas,TRUE,Donor-specific,1
+Vescimonas,TRUE,Mixed,13
+Dysosmobacter,TRUE,Consistent up,0
+Dysosmobacter,TRUE,Consistent down,66
+Dysosmobacter,TRUE,Donor-specific,1
+Dysosmobacter,TRUE,Mixed,17
+Alistipes,TRUE,Consistent up,0
+Alistipes,TRUE,Consistent down,62
+Alistipes,TRUE,Donor-specific,0
+Alistipes,TRUE,Mixed,22
+Parabacteroides,TRUE,Consistent up,0
+Parabacteroides,TRUE,Consistent down,56
+Parabacteroides,TRUE,Donor-specific,4
+Parabacteroides,TRUE,Mixed,24
+Bacteroides,TRUE,Consistent up,0
+Bacteroides,TRUE,Consistent down,44
+Bacteroides,TRUE,Donor-specific,1
+Bacteroides,TRUE,Mixed,39
+Bifidobacterium,TRUE,Consistent up,22
+Bifidobacterium,TRUE,Consistent down,0
+Bifidobacterium,TRUE,Donor-specific,0
+Bifidobacterium,TRUE,Mixed,61
+Anaerostipes,FALSE,Consistent up,19
+Anaerostipes,FALSE,Consistent down,0
+Anaerostipes,FALSE,Donor-specific,8
+Anaerostipes,FALSE,Mixed,54
+Dorea,FALSE,Consistent up,0
+Dorea,FALSE,Consistent down,11
+Dorea,FALSE,Donor-specific,29
+Dorea,FALSE,Mixed,44
+Collinsella,TRUE,Consistent up,10
+Collinsella,TRUE,Consistent down,0
+Collinsella,TRUE,Donor-specific,12
+Collinsella,TRUE,Mixed,62
+Faecalibacterium,FALSE,Consistent up,0
+Faecalibacterium,FALSE,Consistent down,10
+Faecalibacterium,FALSE,Donor-specific,38
+Faecalibacterium,FALSE,Mixed,19
+Segatella,FALSE,Consistent up,0
+Segatella,FALSE,Consistent down,9
+Segatella,FALSE,Donor-specific,15
+Segatella,FALSE,Mixed,57
+Hoskinsella,FALSE,Consistent up,0
+Hoskinsella,FALSE,Consistent down,8
+Hoskinsella,FALSE,Donor-specific,26
+Hoskinsella,FALSE,Mixed,36
+Phocaeicola,TRUE,Consistent up,0
+Phocaeicola,TRUE,Consistent down,7
+Phocaeicola,TRUE,Donor-specific,16
+Phocaeicola,TRUE,Mixed,51

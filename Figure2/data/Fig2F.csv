@@ -1,0 +1,20 @@
+Locus,Start,End,Strand,Gene,Class
+J1_00204,210010,210492,+,pduV,Other pdu-associated protein
+J1_00205,210811,211089,+,pduA1,Microcompartment shell
+J1_00206,211146,211868,+,pduB,Microcompartment shell
+J1_00207,211890,213566,+,pduC,B12-dependent diol dehydratase and reactivase
+J1_00208,213585,214313,+,pduD,B12-dependent diol dehydratase and reactivase
+J1_00209,214325,214855,+,pduE,B12-dependent diol dehydratase and reactivase
+J1_00210,214867,216702,+,pduG,B12-dependent diol dehydratase and reactivase
+J1_00211,216703,217059,+,pduH,B12-dependent diol dehydratase and reactivase
+J1_00212,217060,217521,+,,Microcompartment shell
+J1_00213,217549,217824,+,pduA2,Microcompartment shell
+J1_00214,217856,218482,+,pduL,Propionaldehyde -> propanol / propionate
+J1_00215,218505,219011,+,pduM,Other pdu-associated protein
+J1_00216,218990,219262,+,pduN,Microcompartment shell
+J1_00217,219277,219855,+,pduO,B12 adenosylation
+J1_00218,219965,220444,+,,Other pdu-associated protein
+J1_00219,220446,221879,+,pduP,Propionaldehyde -> propanol / propionate
+J1_00220,221883,223004,+,pduQ,Propionaldehyde -> propanol / propionate
+J1_00221,223028,224215,+,ackA,Propionaldehyde -> propanol / propionate
+J1_00222,224231,224575,+,pduU,Microcompartment shell

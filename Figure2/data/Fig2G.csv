@@ -1,0 +1,31 @@
+Donor,Dose_pct,Species,CPM
+D1,1,Pediococcus acidilactici,3.67383
+D1,1,Levilactobacillus brevis,1.17645
+D1,3,Pediococcus acidilactici,10.1995
+D1,3,Levilactobacillus brevis,7.29637
+D1,5,Pediococcus acidilactici,42.0097
+D1,5,Levilactobacillus brevis,23.9133
+D2,0,Anaerobutyricum hallii,4.19852
+D2,0,Clostridium baratii,6.7286
+D2,0,Unclassified,1.06637
+D2,1,Anaerobutyricum hallii,5.46445
+D2,1,Clostridium baratii,1.09708
+D2,1,Escherichia coli,1.58266
+D2,1,Unclassified,3.57717
+D2,3,Anaerobutyricum hallii,4.3913
+D2,3,Clostridium baratii,3.36967
+D2,3,Klebsiella oxytoca,0.431447
+D2,3,Unclassified,61.5038
+D2,5,Anaerobutyricum hallii,5.35842
+D2,5,Clostridium baratii,5.63285
+D2,5,Other,0.327588
+D2,5,Unclassified,54.1939
+D3,0,Anaerobutyricum hallii,7.44834
+D3,0,Unclassified,2.03253
+D3,1,Anaerobutyricum hallii,4.76897
+D3,1,Unclassified,4.0796
+D3,3,Anaerobutyricum hallii,3.3131
+D3,3,Unclassified,2.07632
+D3,5,Pediococcus acidilactici,2.99329
+D3,5,Anaerobutyricum hallii,4.56759
+D3,5,Levilactobacillus brevis,0.6042
